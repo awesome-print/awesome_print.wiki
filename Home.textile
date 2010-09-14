@@ -2,7 +2,7 @@ Welcome to the awesome_print wiki!
 
 
 Just add this to your .irbrc if you want all return values to print via awesome_print:
-@
+
 require 'ap'
 module IRB
   class Irb
@@ -11,4 +11,3 @@ module IRB
     end
   end
 end
-@
