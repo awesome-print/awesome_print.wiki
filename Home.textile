@@ -1,13 +1,1 @@
 Welcome to the awesome_print wiki!
-
-
-Just add this to your .irbrc if you want all return values to print via awesome_print:
-
-require 'ap'
-module IRB
-  class Irb
-    def output_value
-      ap @context.last_value
-    end
-  end
-end
